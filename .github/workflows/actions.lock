@@ -11,7 +11,7 @@ workflows:
         - 'actions/setup-go@v7.1.0'
         - 'goreleaser/goreleaser-action@v7.3.0'
         - 'shogo82148/actions-goveralls@v1.11.5'
-        - 'shogo82148/actions-setup-perl@v1.44.5'
+        - 'shogo82148/actions-setup-perl@v1.44.6'
         - 'vmactions/freebsd-vm@v1.6.0'
         - 'vmactions/netbsd-vm@v1.5.3'
         - 'vmactions/openbsd-vm@v1.4.9'
@@ -65,9 +65,9 @@ dependencies:
         commit: 'sha1-548a2a7896df420c38df648845a5525a33f82585'
         owner_id: 1157344
         repo_id: 222089012
-    'shogo82148/actions-setup-perl@v1.44.5':
-        ref: 'v1.44.5'
-        commit: 'sha1-eebc5c886de14ebbfcd2493d49a12007d2c30477'
+    'shogo82148/actions-setup-perl@v1.44.6':
+        ref: 'v1.44.6'
+        commit: 'sha1-5ea674d4659deeadfc66a192e90a239404c012f2'
         owner_id: 1157344
         repo_id: 205511355
     'vmactions/freebsd-vm@v1.6.0':
