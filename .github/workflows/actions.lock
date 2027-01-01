@@ -14,7 +14,7 @@ workflows:
         - 'shogo82148/actions-setup-perl@v1.44.6'
         - 'vmactions/freebsd-vm@v1.6.1'
         - 'vmactions/netbsd-vm@v1.5.3'
-        - 'vmactions/openbsd-vm@v1.4.9'
+        - 'vmactions/openbsd-vm@v1.5.0'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
@@ -80,8 +80,8 @@ dependencies:
         commit: 'sha1-5957cf330aef2e6ddc63c604364c99ce2e02b91d'
         owner_id: 71690866
         repo_id: 324264532
-    'vmactions/openbsd-vm@v1.4.9':
-        ref: 'v1.4.9'
-        commit: 'sha1-f1ca8bc8ecc5b6ef7218e5b914836e067e1546d3'
+    'vmactions/openbsd-vm@v1.5.0':
+        ref: 'v1.5.0'
+        commit: 'sha1-e134fcc94e49365caeaf8934e490b79381d4b1b4'
         owner_id: 71690866
         repo_id: 300542254

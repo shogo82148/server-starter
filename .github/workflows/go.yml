@@ -120,7 +120,7 @@ jobs:
 
       - name: Test on OpenBSD
         if: matrix.os == 'openbsd'
-        uses: vmactions/openbsd-vm@v1.4.9
+        uses: vmactions/openbsd-vm@v1.5.0
         with:
           usesh: true
           prepare: pkg_add go
