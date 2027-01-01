@@ -106,7 +106,7 @@ jobs:
 
       - name: Test on NetBSD
         if: matrix.os == 'netbsd'
-        uses: vmactions/netbsd-vm@v1.5.3
+        uses: vmactions/netbsd-vm@v1.5.5
         with:
           usesh: true
           prepare: |
